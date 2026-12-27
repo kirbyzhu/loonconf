@@ -1,84 +1,102 @@
 # == 常用国际支付平台 ==
-DOMAIN-SUFFIX,paypal.com,lisa
-DOMAIN-SUFFIX,paypalobjects.com,lisa
-DOMAIN-SUFFIX,paypal-mktg.com,lisa
-DOMAIN-KEYWORD,paypal,lisa
-DOMAIN-SUFFIX,stripe.com,lisa
-DOMAIN-SUFFIX,stripe.network,lisa
-DOMAIN-SUFFIX,payoneer.com,lisa
-DOMAIN-SUFFIX,squareup.com,lisa
+DOMAIN-SUFFIX,paypal.com,dmit
+DOMAIN-SUFFIX,paypalobjects.com,dmit
+DOMAIN-SUFFIX,paypal-mktg.com,dmit
+DOMAIN-SUFFIX,paypal-corp.com,dmit
+DOMAIN-SUFFIX,paypal-crypto.com,dmit
+DOMAIN-SUFFIX,venmo.com,dmit
+DOMAIN-KEYWORD,paypal,dmit
+DOMAIN-SUFFIX,stripe.com,dmit
+DOMAIN-SUFFIX,stripe.network,dmit
+DOMAIN-SUFFIX,payoneer.com,dmit
+DOMAIN-SUFFIX,squareup.com,dmit
 
 # == 国际汇款与新兴数字银行 ==
-DOMAIN-SUFFIX,wise.com,lisa
-DOMAIN-SUFFIX,transferwise.com,lisa
-DOMAIN-SUFFIX,revolut.com,lisa
-DOMAIN-SUFFIX,monzo.com,lisa
-DOMAIN-SUFFIX,n26.com,lisa
-DOMAIN-SUFFIX,curve.com,lisa
+DOMAIN-SUFFIX,wise.com,dmit
+DOMAIN-SUFFIX,transferwise.com,dmit
+DOMAIN-SUFFIX,revolut.com,dmit
+DOMAIN-SUFFIX,monzo.com,dmit
+DOMAIN-SUFFIX,n26.com,dmit
+DOMAIN-SUFFIX,curve.com,dmit
 
 # == 传统跨国银行 (北美、欧洲等) ==
-DOMAIN-SUFFIX,citi.com,lisa
-DOMAIN-SUFFIX,citibank.com,lisa
-DOMAIN-SUFFIX,chase.com,lisa
-DOMAIN-SUFFIX,bankofamerica.com,lisa
-DOMAIN-SUFFIX,bofa.com,lisa
-DOMAIN-SUFFIX,wellsfargo.com,lisa
-DOMAIN-SUFFIX,capitalone.com,lisa
-DOMAIN-SUFFIX,hsbc.com,lisa
-DOMAIN-SUFFIX,hsbc.co.uk,lisa
-DOMAIN-SUFFIX,barclays.com,lisa
-DOMAIN-SUFFIX,barclays.co.uk,lisa
-DOMAIN-SUFFIX,standardchartered.com,lisa
+DOMAIN-SUFFIX,citi.com,dmit
+DOMAIN-SUFFIX,citibank.com,dmit
+DOMAIN-SUFFIX,chase.com,dmit
+DOMAIN-SUFFIX,chasecdn.com,dmit
+DOMAIN-SUFFIX,jpmorgan.com,dmit
+DOMAIN-SUFFIX,jpmorganchase.com,dmit
+DOMAIN-SUFFIX,chaseonlinesecure.com,dmit
+DOMAIN-SUFFIX,bankofamerica.com,dmit
+DOMAIN-SUFFIX,bofa.com,dmit
+DOMAIN-SUFFIX,bac-assets.com,dmit
+DOMAIN-SUFFIX,bofaml.com,dmit
+DOMAIN-SUFFIX,merrilledge.com,dmit
+DOMAIN-SUFFIX,merrilllynch.com,dmit
+DOMAIN-SUFFIX,wellsfargo.com,dmit
+DOMAIN-SUFFIX,capitalone.com,dmit
+DOMAIN-SUFFIX,capitalone360.com,dmit
+DOMAIN-SUFFIX,capone.com,dmit
+DOMAIN-SUFFIX,capitalone.ca,dmit
+DOMAIN-SUFFIX,capitalone.co.uk,dmit
+DOMAIN-SUFFIX,hsbc.com,dmit
+DOMAIN-SUFFIX,hsbc.co.uk,dmit
+DOMAIN-SUFFIX,barclays.com,dmit
+DOMAIN-SUFFIX,barclays.co.uk,dmit
+DOMAIN-SUFFIX,standardchartered.com,dmit
 
 # == 信用卡发卡机构与网络 ==
-DOMAIN-SUFFIX,americanexpress.com,lisa
-DOMAIN-SUFFIX,amex.com,lisa
-DOMAIN-SUFFIX,aexp.com,lisa
-DOMAIN-SUFFIX,discover.com,lisa
-DOMAIN-SUFFIX,discovercard.com,lisa
-DOMAIN-SUFFIX,visa.com,lisa
-DOMAIN-SUFFIX,mastercard.com,lisa
-DOMAIN-SUFFIX,mastercard.us,lisa
-DOMAIN-SUFFIX,dinersclub.com,lisa
+DOMAIN-SUFFIX,americanexpress.com,dmit
+DOMAIN-SUFFIX,amex.com,dmit
+DOMAIN-SUFFIX,aexp.com,dmit
+DOMAIN-SUFFIX,aexp-static.com,dmit
+DOMAIN-SUFFIX,americanexpressbusiness.com,dmit
+DOMAIN-SUFFIX,amex.us,dmit
+DOMAIN-SUFFIX,discover.com,dmit
+DOMAIN-SUFFIX,discovercard.com,dmit
+DOMAIN-SUFFIX,visa.com,dmit
+DOMAIN-SUFFIX,mastercard.com,dmit
+DOMAIN-SUFFIX,mastercard.us,dmit
+DOMAIN-SUFFIX,dinersclub.com,dmit
 
 # == 信用记录与征信机构 ==
 # 北美三大征信局
-DOMAIN-SUFFIX,equifax.com,lisa
-DOMAIN-SUFFIX,experian.com,lisa
-DOMAIN-SUFFIX,transunion.com,lisa
+DOMAIN-SUFFIX,equifax.com,dmit
+DOMAIN-SUFFIX,experian.com,dmit
+DOMAIN-SUFFIX,transunion.com,dmit
 # 常用信用分查询平台
-DOMAIN-SUFFIX,creditkarma.com,lisa
-DOMAIN-SUFFIX,myfico.com,lisa
-DOMAIN-SUFFIX,fico.com,lisa
-DOMAIN-SUFFIX,annualcreditreport.com,lisa
-DOMAIN-SUFFIX,clearscore.com,lisa
-DOMAIN-SUFFIX,creditchecktotal.com,lisa
+DOMAIN-SUFFIX,creditkarma.com,dmit
+DOMAIN-SUFFIX,myfico.com,dmit
+DOMAIN-SUFFIX,fico.com,dmit
+DOMAIN-SUFFIX,annualcreditreport.com,dmit
+DOMAIN-SUFFIX,clearscore.com,dmit
+DOMAIN-SUFFIX,creditchecktotal.com,dmit
 
 # == 国际券商与投资理财 ==
-DOMAIN-SUFFIX,schwab.com,lisa
-DOMAIN-SUFFIX,fidelity.com,lisa
-DOMAIN-SUFFIX,tdameritrade.com,lisa
-DOMAIN-SUFFIX,ibkr.com,lisa
-DOMAIN-SUFFIX,interactivebrokers.com,lisa
+DOMAIN-SUFFIX,schwab.com,dmit
+DOMAIN-SUFFIX,fidelity.com,dmit
+DOMAIN-SUFFIX,tdameritrade.com,dmit
+DOMAIN-SUFFIX,ibkr.com,dmit
+DOMAIN-SUFFIX,interactivebrokers.com,dmit
 
 # == Intuit 及其旗下产品 (财务、税务、记账) ==
-DOMAIN-SUFFIX,intuit.com,lisa
-DOMAIN-SUFFIX,intuitcdn.net,lisa
-DOMAIN-SUFFIX,intuitecom.com,lisa
-DOMAIN-SUFFIX,turbotax.com,lisa
-DOMAIN-SUFFIX,quickbooks.com,lisa
-DOMAIN-SUFFIX,mint.com,lisa
-DOMAIN-KEYWORD,intuit,lisa
+DOMAIN-SUFFIX,intuit.com,dmit
+DOMAIN-SUFFIX,intuitcdn.net,dmit
+DOMAIN-SUFFIX,intuitecom.com,dmit
+DOMAIN-SUFFIX,turbotax.com,dmit
+DOMAIN-SUFFIX,quickbooks.com,dmit
+DOMAIN-SUFFIX,mint.com,dmit
+DOMAIN-KEYWORD,intuit,dmit
 
 # == 加密货币交易所 (按需开启) ==
-DOMAIN-SUFFIX,binance.com,lisa
-DOMAIN-SUFFIX,coinbase.com,lisa
-DOMAIN-SUFFIX,kraken.com,lisa
-DOMAIN-SUFFIX,okx.com,lisa
+DOMAIN-SUFFIX,binance.com,dmit
+DOMAIN-SUFFIX,coinbase.com,dmit
+DOMAIN-SUFFIX,kraken.com,dmit
+DOMAIN-SUFFIX,okx.com,dmit
 
 # == 其他金融工具与通讯 ==
 # Priority Pass (PP卡) 相关
-DOMAIN,combine.urbanairship.com,lisa
-DOMAIN,api.te-collinson.com,lisa
+DOMAIN,combine.urbanairship.com,dmit
+DOMAIN,api.te-collinson.com,dmit
 # 通讯服务
-DOMAIN-SUFFIX,textnow.com,lisa
+DOMAIN-SUFFIX,textnow.com,dmit
