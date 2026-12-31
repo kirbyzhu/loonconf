@@ -1,6 +1,6 @@
 # == 苹果推送服务及基础网络 (Apple Push & CDN) ==
 DOMAIN-SUFFIX,push.apple.com,DIRECT
-DOMAIN-SUFFIX,akadns.net,DIRECT
+DOMAIN-SUFFIX,push-apple.com.akadns.net,DIRECT
 DOMAIN-KEYWORD,apple.com.edgekey.net,DIRECT
 
 # 苹果服务 IPv4 网段

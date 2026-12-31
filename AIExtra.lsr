@@ -1,6 +1,9 @@
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,dmit
 DOMAIN,openaicomproductionae4b.blob.core.windows.net,dmit
 DOMAIN,production-openaicom-storage.azureedge.net,dmit
+DOMAIN,openaiapi-site.azureedge.net,dmit
+AND,((DOMAIN-KEYWORD,chatgpt-async-webps-prod-),(DOMAIN-SUFFIX,webpubsub.azure.com)),dmit
+AND,((DOMAIN-KEYWORD,openaicom-api-),(DOMAIN-SUFFIX,azurefd.net)),dmit
 DOMAIN-SUFFIX,openai.azure.com,dmit
 DOMAIN-SUFFIX,cognitiveservices.azure.com,dmit
 DOMAIN-SUFFIX,services.ai.azure.com,dmit
